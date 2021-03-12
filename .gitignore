@@ -51,3 +51,7 @@ documentation/doxygen/*.dot
 
 # Pycache
 __pycache__
+
+*~
+.ccls-cache
+
