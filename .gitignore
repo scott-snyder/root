@@ -46,3 +46,7 @@ documentation/doxygen/*.jpg
 
 # Pycache
 __pycache__
+
+*~
+.ccls-cache
+
