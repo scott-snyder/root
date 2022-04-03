@@ -1,5 +1,5 @@
 /*************************************************************************
- * Copyright (C) 1995-2021, Rene Brun and Fons Rademakers.               *
+ * Copyright (C) 1995-2024, Rene Brun and Fons Rademakers.               *
  * All rights reserved.                                                  *
  *                                                                       *
  * For the licensing terms see $ROOTSYS/LICENSE.                         *
@@ -70,9 +70,9 @@ namespace {
 /// We want RLoopManagers to be able to add their code to a global "code to execute via cling",
 /// so that, lazily, we can jit everything that's needed by all RDFs in one go, which is potentially
 /// much faster than jitting each RLoopManager's code separately.
-std::string &GetCodeToJit()
+std::vector<std::string> &GetCodeToJit()
 {
-   static std::string code;
+   static std::vector<std::string> code;
    return code;
 }
 
@@ -896,15 +896,18 @@ void RLoopManager::Jit()
       return;
    }
    const std::string codeToDeclare = std::move(GetCodeToDeclare());
-   const std::string code = std::move(GetCodeToJit());
+   const std::vector<std::string> code = std::move(GetCodeToJit());
 
    TStopwatch s;
    s.Start();
    if (!codeToDeclare.empty()) {
       DeclareAndRetrieveDeferredJitCalls(codeToDeclare);
    }
-   if (!code.empty()) {
-      RDFInternal::InterpreterCalc(code, "RLoopManager::Run");
+   for (const std::string& s : code) {
+     FILE* f = fopen("jit.log", "a");
+     fwrite (s.c_str(), s.size(), 1, f);
+     fclose (f);
+     RDFInternal::InterpreterCalc(s, "RLoopManager::Run");
    }
    s.Stop();
    R__LOG_INFO(RDFLogChannel()) << "Just-in-time compilation phase completed"
@@ -1089,7 +1092,13 @@ void RLoopManager::Report(ROOT::RDF::RCutFlowReport &rep) const
 void RLoopManager::ToJitExec(const std::string &code) const
 {
    R__WRITE_LOCKGUARD(ROOT::gCoreMutex);
-   GetCodeToJit().append(code);
+   std::vector<std::string>& v = GetCodeToJit();
+   if (v.empty() || v.back().size() + code.size() > 1000000) {
+     v.push_back (code);
+   }
+   else {
+     v.back().append(code);
+   }
 }
 
 void RLoopManager::RegisterJitHelperCall(const std::string &funcBody,
