@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "fa0b0bd55d80925fd116465225358f8431b0ff57",
-  "head": "c7be734604c93c1c21198dadd74ea4b34b40f75c",
+  "prev": "436f6ce2c70fbd784f4be6de0c0b818f5fba8b56",
+  "head": "752143c5f41af4827695bb0bc289ccd80716ef5a",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -12,7 +12,8 @@
     "cxxstd",
     "libname",
     "gcc15",
-    "locallcg"
+    "locallcg",
+    "refresh-temp"
   ],
   "unapplied": [],
   "hidden": [],
@@ -46,6 +47,9 @@
     },
     "locallcg": {
       "oid": "c7be734604c93c1c21198dadd74ea4b34b40f75c"
+    },
+    "refresh-temp": {
+      "oid": "752143c5f41af4827695bb0bc289ccd80716ef5a"
     }
   }
 }
