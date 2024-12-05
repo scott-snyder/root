@@ -1,19 +1,15 @@
 {
   "version": 5,
-  "prev": "f48249af1bf20c8db7d5ddfe1b40e1ae3e8e2cda",
-  "head": "ac29e87ba3ea22c6bba08cfabffff0fd063d44d5",
+  "prev": "3f483a3f2d3d70fe20a16a2cd50e12a4d1454b13",
+  "head": "8b6f5761918227f3802651d0c9125e1f835efdde",
   "applied": [
-    "gitignore",
-    "refresh-temp"
+    "gitignore"
   ],
   "unapplied": [],
   "hidden": [],
   "patches": {
     "gitignore": {
-      "oid": "c1105aeaed8b8be3fcd440713e7dc4e6a14a265c"
-    },
-    "refresh-temp": {
-      "oid": "ac29e87ba3ea22c6bba08cfabffff0fd063d44d5"
+      "oid": "8b6f5761918227f3802651d0c9125e1f835efdde"
     }
   }
 }
