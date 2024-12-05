@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "cb0c5904b2fbec8c6f7c05967352b62473965d1d",
-  "head": "5c8f8c8421dd6b9952d1e5d4328627494db5b399",
+  "prev": "aa3132d2728c50ad02fceee034f437e48dc8256e",
+  "head": "d46ca90f84387b75937150819cd5bf90acd8cd4b",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -11,8 +11,7 @@
     "cnvtmp",
     "cxxstd",
     "libname",
-    "gcc15",
-    "refresh-temp"
+    "gcc15"
   ],
   "unapplied": [],
   "hidden": [],
@@ -42,10 +41,7 @@
       "oid": "d900c7dbf080b29f46f74630339ec67693d6f847"
     },
     "gcc15": {
-      "oid": "f4ebbb7b965d32ad8157f715a7f2f6fab93548da"
-    },
-    "refresh-temp": {
-      "oid": "5c8f8c8421dd6b9952d1e5d4328627494db5b399"
+      "oid": "d46ca90f84387b75937150819cd5bf90acd8cd4b"
     }
   }
 }
