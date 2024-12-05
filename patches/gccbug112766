@@ -1,6 +1,0 @@
-Bottom: 96ec2cbb48d041a8c36138b11b7728776477081f
-Top:    d868df98d1641c412e7bf9712657dc333ae6efbb
-Author: scott snyder <sss@karma>
-Date:   2024-12-04 20:01:27 -0500
-
-Work around gcc14 bug.

@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "71401330df28497fbc7e2b930e3726141348dc04",
-  "head": "d9ef6608f4ef8e27da6bb2dafc5dad22db3418d5",
+  "prev": "5662fdba259151645577fd2f40c3e4a0ee796b13",
+  "head": "d900c7dbf080b29f46f74630339ec67693d6f847",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -10,8 +10,7 @@
     "selfix",
     "cnvtmp",
     "cxxstd",
-    "libname",
-    "gccbug112766"
+    "libname"
   ],
   "unapplied": [],
   "hidden": [],
@@ -21,9 +20,6 @@
     },
     "cxxstd": {
       "oid": "fae3d74be4aad9895f924dac34472f0e5bde45ee"
-    },
-    "gccbug112766": {
-      "oid": "d9ef6608f4ef8e27da6bb2dafc5dad22db3418d5"
     },
     "gitignore": {
       "oid": "8b6f5761918227f3802651d0c9125e1f835efdde"
