@@ -1,4 +1,4 @@
-# Copyright (C) 1995-2022, Rene Brun and Fons Rademakers.
+# Copyright (C) 1995-2024, Rene Brun and Fons Rademakers.
 # All rights reserved.
 #
 # For the licensing terms see $ROOTSYS/LICENSE.
@@ -88,7 +88,7 @@ include(CheckIncludeFileCXX)
 include(ExternalProject)
 include(FindPackageHandleStandardArgs)
 
-set(lcgpackages https://lcgpackages.web.cern.ch/lcgpackages/tarFiles/sources)
+set(lcgpackages /home/sss/root/lcgpackages)
 string(REPLACE "-Werror " "" ROOT_EXTERNAL_CXX_FLAGS "${CMAKE_CXX_FLAGS} ")
 
 #--- Search for packages that are absolutely necessary--------------------------
