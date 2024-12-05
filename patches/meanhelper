@@ -1,0 +1,12 @@
+Bottom: 96ec2cbb48d041a8c36138b11b7728776477081f
+Top:    96ec2cbb48d041a8c36138b11b7728776477081f
+Author: sss <sss@karma>
+Date:   2024-12-04 20:02:50 -0500
+
+Work around cling problem in clang build.
+
+Otherwise, the xAODDataSource/dataFrameTypeConversion test crashes
+in the clang build with cling unable to find the symbol
+
+_ZN4ROOT8Internal3RDF10MeanHelper4ExecISt6vectorIfSaIfEELi0EEEvjRKT_
+void ROOT::Internal::RDF::MeanHelper::Exec<std::vector<float, std::allocator<float> >, 0>(unsigned int, std::vector<float, std::allocator<float> > const&)

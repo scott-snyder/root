@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "5662fdba259151645577fd2f40c3e4a0ee796b13",
-  "head": "d900c7dbf080b29f46f74630339ec67693d6f847",
+  "prev": "5de2204f67c02b29cf41feeb429cbf7b2cb91195",
+  "head": "60471ba2a32a3a7b1c7f8fb0d44a4137d7cd1f02",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -10,7 +10,8 @@
     "selfix",
     "cnvtmp",
     "cxxstd",
-    "libname"
+    "libname",
+    "meanhelper"
   ],
   "unapplied": [],
   "hidden": [],
@@ -29,6 +30,9 @@
     },
     "libname": {
       "oid": "d900c7dbf080b29f46f74630339ec67693d6f847"
+    },
+    "meanhelper": {
+      "oid": "60471ba2a32a3a7b1c7f8fb0d44a4137d7cd1f02"
     },
     "selfix": {
       "oid": "b740e328ce668ab2749245c7a69e21c07445a9ef"
