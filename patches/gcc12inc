@@ -1,0 +1,8 @@
+Bottom: a7ab5a7a2b59e476c729deaadfe8250b62c8db6e
+Top:    a2fba7a16f3d916b69a5b6985b5113533da0cc15
+Author: scott snyder <sss@karma>
+Date:   2024-12-04 20:00:19 -0500
+
+Need to #include <string> for std::memcpy.
+    
+Needed to fix compilation with gcc12.
