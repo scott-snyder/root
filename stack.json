@@ -1,9 +1,15 @@
 {
   "version": 5,
-  "prev": null,
-  "head": "53584924ebd8d3e93ff4aaf5a2e8475cac7ec91c",
-  "applied": [],
+  "prev": "e2bf7af1de3b0376e0810777f4cf937bfdc55476",
+  "head": "c1105aeaed8b8be3fcd440713e7dc4e6a14a265c",
+  "applied": [
+    "gitignore"
+  ],
   "unapplied": [],
   "hidden": [],
-  "patches": {}
+  "patches": {
+    "gitignore": {
+      "oid": "c1105aeaed8b8be3fcd440713e7dc4e6a14a265c"
+    }
+  }
 }
