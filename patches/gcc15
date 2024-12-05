@@ -1,0 +1,6 @@
+Bottom: 96ec2cbb48d041a8c36138b11b7728776477081f
+Top:    96ec2cbb48d041a8c36138b11b7728776477081f
+Author: sss <sss@karma>
+Date:   2024-12-04 23:14:50 -0500
+
+Fix compilation with gcc15

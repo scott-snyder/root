@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "61dd8c45917cbcc5b0a9a4ca3dfcd2782fd33bfc",
-  "head": "d900c7dbf080b29f46f74630339ec67693d6f847",
+  "prev": "bff564e9cb9458ae5b21c28fcdcc5eb7a0144862",
+  "head": "f4ebbb7b965d32ad8157f715a7f2f6fab93548da",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -10,34 +10,38 @@
     "selfix",
     "cnvtmp",
     "cxxstd",
-    "libname"
+    "libname",
+    "gcc15"
   ],
   "unapplied": [],
   "hidden": [],
   "patches": {
+    "gitignore": {
+      "oid": "8b6f5761918227f3802651d0c9125e1f835efdde"
+    },
+    "unused-warn": {
+      "oid": "8a23ded924b6b6bb62b3cef857a3b91391b4b248"
+    },
+    "th2poly": {
+      "oid": "5e84a6cb4944ecde3e32fe9c89654443d2c34a72"
+    },
+    "jitcrash": {
+      "oid": "fd046a011c5585226b560973c141c3dd86eb7a85"
+    },
+    "selfix": {
+      "oid": "b740e328ce668ab2749245c7a69e21c07445a9ef"
+    },
     "cnvtmp": {
       "oid": "78a1f9fc35bc32edd2cc70eca43d2e60a4d041b4"
     },
     "cxxstd": {
       "oid": "fae3d74be4aad9895f924dac34472f0e5bde45ee"
     },
-    "gitignore": {
-      "oid": "8b6f5761918227f3802651d0c9125e1f835efdde"
-    },
-    "jitcrash": {
-      "oid": "fd046a011c5585226b560973c141c3dd86eb7a85"
-    },
     "libname": {
       "oid": "d900c7dbf080b29f46f74630339ec67693d6f847"
     },
-    "selfix": {
-      "oid": "b740e328ce668ab2749245c7a69e21c07445a9ef"
-    },
-    "th2poly": {
-      "oid": "5e84a6cb4944ecde3e32fe9c89654443d2c34a72"
-    },
-    "unused-warn": {
-      "oid": "8a23ded924b6b6bb62b3cef857a3b91391b4b248"
+    "gcc15": {
+      "oid": "f4ebbb7b965d32ad8157f715a7f2f6fab93548da"
     }
   }
 }
