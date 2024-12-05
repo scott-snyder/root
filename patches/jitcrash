@@ -1,0 +1,6 @@
+Bottom: 2581cd43a74ec1292ca3a4ce067936dc1ba90651
+Top:    a7ab5a7a2b59e476c729deaadfe8250b62c8db6e
+Author: scott snyder <sss@karma>
+Date:   2024-12-04 20:00:14 -0500
+
+Fix crashes due to jitted functions getting too large.
