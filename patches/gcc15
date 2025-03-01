@@ -1,6 +1,0 @@
-Bottom: fff16646c4f9dc9f240ba89b90720ffc9d81a83f
-Top:    fff16646c4f9dc9f240ba89b90720ffc9d81a83f
-Author: sss <sss@karma>
-Date:   2025-02-28 22:00:06 -0500
-
-Fix compilation with gcc15
