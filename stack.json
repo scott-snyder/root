@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "459d2d20276acf5c9f112d7d6b00375e09fdc07e",
-  "head": "e689cbfb4a6353230299b1b37a22c253b88d4350",
+  "prev": "d5c48cc317a9fd1fedd951f6dbfecd6e1b22cef0",
+  "head": "0048c1a1f2858e8aafc1c4a6c0f92d9242721bd4",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -9,13 +9,17 @@
     "jitcrash",
     "selfix",
     "cxxstd",
-    "libname"
+    "libname",
+    "gcc15"
   ],
   "unapplied": [],
   "hidden": [],
   "patches": {
     "cxxstd": {
       "oid": "2f0abe7a696195e1304a845709dbc9448628a5db"
+    },
+    "gcc15": {
+      "oid": "0048c1a1f2858e8aafc1c4a6c0f92d9242721bd4"
     },
     "gitignore": {
       "oid": "cdf3f567613d59f73d36e458bf809ab2bed4af70"
