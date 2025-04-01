@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "3538298e3b0d9eedd063eec6af9c4de29979b520",
-  "head": "37ca151eb9ce549bceb5632d6af1417594becd76",
+  "prev": "062fb0174d68f06702d6a782954973972430056d",
+  "head": "e07cec5a4f1a7f954dfbe8d1d8f65a9fc0ba7105",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -10,7 +10,8 @@
     "selfix",
     "cxxstd",
     "libname",
-    "locallcg"
+    "locallcg",
+    "interpreter-Always-build-LLVM"
   ],
   "unapplied": [],
   "hidden": [],
@@ -20,6 +21,9 @@
     },
     "gitignore": {
       "oid": "4369aed8a3b4197f34b9983d6083f53bb2911e29"
+    },
+    "interpreter-Always-build-LLVM": {
+      "oid": "e07cec5a4f1a7f954dfbe8d1d8f65a9fc0ba7105"
     },
     "jitcrash": {
       "oid": "591cd15291855403ef1ff29920b3e27445858a58"
