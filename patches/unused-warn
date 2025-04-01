@@ -1,0 +1,7 @@
+Bottom: 20a3a96304a02a8e648f43a03edb31869ce7f46b
+Top:    1598c2782ed3e1dc6b9c9485541f120670b1ecbf
+Author: scott snyder <sss@karma>
+Date:   2021-12-06 17:48:35 -0500
+
+Avoid giving warnings when cling wraps a [[nodiscard]] function.
+
