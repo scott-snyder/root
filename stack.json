@@ -1,12 +1,13 @@
 {
   "version": 5,
-  "prev": "0054d0883ad24a5ddbeee8c1c4dac7b9ca283e6a",
-  "head": "94582f9c334fb1624e1ce7370b1743c1c218e4bd",
+  "prev": "7f78294fa2be2e1a7853b098b65403ec729e84f9",
+  "head": "52a4ecb6ea8692757ead8d67cc58cbe1de8349f0",
   "applied": [
     "gitignore",
     "unused-warn",
     "th2poly",
-    "jitcrash"
+    "jitcrash",
+    "selfix"
   ],
   "unapplied": [],
   "hidden": [],
@@ -16,6 +17,9 @@
     },
     "jitcrash": {
       "oid": "94582f9c334fb1624e1ce7370b1743c1c218e4bd"
+    },
+    "selfix": {
+      "oid": "52a4ecb6ea8692757ead8d67cc58cbe1de8349f0"
     },
     "th2poly": {
       "oid": "8ada4de608ac25b62ab213e8062ea72319e200c1"
