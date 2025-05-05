@@ -1,4 +1,4 @@
-# Copyright (C) 1995-2022, Rene Brun and Fons Rademakers.
+# Copyright (C) 1995-2025, Rene Brun and Fons Rademakers.
 # All rights reserved.
 #
 # For the licensing terms see $ROOTSYS/LICENSE.
@@ -60,9 +60,9 @@ set(DIR_PERMISSIONS DIRECTORY_PERMISSIONS OWNER_READ OWNER_WRITE OWNER_EXECUTE G
 if(NOT $ENV{ROOTSYS} STREQUAL "" AND NOT $ENV{ROOTSYS} STREQUAL "${CMAKE_BINARY_DIR}")
   function(strip_path ENV_VAR _path)
     if(NOT $ENV{${ENV_VAR}} STREQUAL "")
-      string(REPLACE ":${_path}:" ":" _temp_envvar $ENV{${ENV_VAR}})
-      string(REGEX REPLACE "^${_path}:" "" _temp_envvar ${_temp_envvar})
-      string(REGEX REPLACE ":${_path}$" "" _temp_envvar ${_temp_envvar})
+      string(REPLACE ":${_path}:" ":" _temp_envvar "$ENV{${ENV_VAR}}")
+      string(REGEX REPLACE "^${_path}:" "" _temp_envvar "${_temp_envvar}")
+      string(REGEX REPLACE ":${_path}$" "" _temp_envvar "${_temp_envvar}")
       if (_temp_envvar STREQUAL _path)
         set(ENV{ENV_VAR} "")
       else()
