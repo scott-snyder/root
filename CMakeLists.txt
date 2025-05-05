@@ -1,4 +1,4 @@
-# Copyright (C) 1995-2022, Rene Brun and Fons Rademakers.
+# Copyright (C) 1995-2025, Rene Brun and Fons Rademakers.
 # All rights reserved.
 #
 # For the licensing terms see $ROOTSYS/LICENSE.
@@ -59,9 +59,9 @@ set(DIR_PERMISSIONS DIRECTORY_PERMISSIONS OWNER_READ OWNER_WRITE OWNER_EXECUTE G
 # of a different ROOT build available / visible / reachable.
 if(NOT $ENV{ROOTSYS} STREQUAL "")
   function(strip_path ENV_VAR _path)
-    string(REPLACE ":${_path}:" ":" _temp_envvar $ENV{${ENV_VAR}})
-    string(REGEX REPLACE "^${_path}:" "" _temp_envvar ${_temp_envvar})
-    string(REGEX REPLACE ":${_path}$" "" _temp_envvar ${_temp_envvar})
+    string(REPLACE ":${_path}:" ":" _temp_envvar "$ENV{${ENV_VAR}}")
+    string(REGEX REPLACE "^${_path}:" "" _temp_envvar "${_temp_envvar}")
+    string(REGEX REPLACE ":${_path}$" "" _temp_envvar "${_temp_envvar}")
     if (_temp_envvar STREQUAL _path)
       set(ENV{ENV_VAR} "")
     else()
