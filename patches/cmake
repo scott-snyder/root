@@ -1,0 +1,6 @@
+Bottom: 6871ac27bc27fe82d7f85e5082ac1061bfbb5079
+Top:    6871ac27bc27fe82d7f85e5082ac1061bfbb5079
+Author: sss <sss@karma>
+Date:   2025-06-03 15:57:19 -0400
+
+Missing quotes in cmake file.
