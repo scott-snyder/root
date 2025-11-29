@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "c320e2dc41d3408e6c8192c61065cf7e798bb307",
-  "head": "e95a05c393606ac77737c87a5019b6e37ff5d111",
+  "prev": "f39aab82f1a060ba0fd173625467ed5df35b4805",
+  "head": "c00e3771b5c1d6accd942fa4de30be2d6fdbfd72",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -10,11 +10,15 @@
     "selfix",
     "cxxstd",
     "libname",
-    "locallcg"
+    "locallcg",
+    "cmake"
   ],
   "unapplied": [],
   "hidden": [],
   "patches": {
+    "cmake": {
+      "oid": "c00e3771b5c1d6accd942fa4de30be2d6fdbfd72"
+    },
     "cxxstd": {
       "oid": "b2178574731640504558342aa59194cefcca1ee5"
     },
