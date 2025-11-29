@@ -1,0 +1,6 @@
+Bottom: f591f27df0053e6a25ed2f99e1ac8b451efc0cfb
+Top:    2562373a51177569ce3cf370009b14b7214c0ec7
+Author: scott snyder <sss@karma>
+Date:   2025-11-28 22:35:31 -0500
+
+Better diagnostic for dynamic linking failure.
