@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "b6a7309a65a3a2542e1de4ffc3a18347bc434804",
-  "head": "a85c40a63ed9b73d0796cce779b4af8ca957b7ba",
+  "prev": "c320e2dc41d3408e6c8192c61065cf7e798bb307",
+  "head": "e95a05c393606ac77737c87a5019b6e37ff5d111",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -9,7 +9,8 @@
     "jitcrash",
     "selfix",
     "cxxstd",
-    "libname"
+    "libname",
+    "locallcg"
   ],
   "unapplied": [],
   "hidden": [],
@@ -25,6 +26,9 @@
     },
     "libname": {
       "oid": "a85c40a63ed9b73d0796cce779b4af8ca957b7ba"
+    },
+    "locallcg": {
+      "oid": "e95a05c393606ac77737c87a5019b6e37ff5d111"
     },
     "selfix": {
       "oid": "6be5e813b66513ec7ab74353125f60446c977120"
