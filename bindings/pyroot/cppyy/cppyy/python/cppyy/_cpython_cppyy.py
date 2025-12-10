@@ -22,11 +22,12 @@ __all__ = [
 # First load the dependency libraries of the backend, then pull in the libcppyy
 # extension module. If the backed can't be loaded, it was probably linked
 # statically into the extension module, so we don't error out at this point.
-try:
-    from cppyy_backend import loader
-    c = loader.load_cpp_backend()
-except ImportError:
-    c = None
+#try:
+#    from cppyy_backend import loader
+#    c = loader.load_cpp_backend()
+#except ImportError:
+#    c = None
+c = None
 
 if platform.system() == "Windows":
     # On Windows, the library has to be searched without prefix
