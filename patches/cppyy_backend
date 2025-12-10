@@ -1,0 +1,6 @@
+Bottom: 135cecf5c76292a2883471eadb9890b29a930a9c
+Top:    135cecf5c76292a2883471eadb9890b29a930a9c
+Author: sss <sss@karma>
+Date:   2025-12-10 11:36:35 -0500
+
+Don't try to load cppyy_backend.
