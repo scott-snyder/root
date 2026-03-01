@@ -1,17 +1,21 @@
 {
   "version": 5,
-  "prev": "a2e0854c37529fa8b143c50334461b66f153c2f9",
-  "head": "4305bf38193c410edf80eafb7990b175260ada8f",
+  "prev": "754bd6bbbde333051308a6607dbdb06e1e84b571",
+  "head": "19ee045cfdb0df719922206b367e6af0464a8f75",
   "applied": [
     "gitignore",
     "unused-warn",
-    "th2poly"
+    "th2poly",
+    "jitcrash"
   ],
   "unapplied": [],
   "hidden": [],
   "patches": {
     "gitignore": {
       "oid": "bdaf147c89c1b642c853263cbfab8303c6f42b37"
+    },
+    "jitcrash": {
+      "oid": "19ee045cfdb0df719922206b367e6af0464a8f75"
     },
     "th2poly": {
       "oid": "4305bf38193c410edf80eafb7990b175260ada8f"
