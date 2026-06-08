@@ -1,0 +1,6 @@
+Bottom: 5ce7fb08a7f9d8017c8be8f1956fc8b88ca0bbee
+Top:    6e5b3c797773bda25859df63f6463268c06b541c
+Author: scott snyder <sss@karma>
+Date:   2026-06-08 10:04:27 -0400
+
+Don't complain about mismatched c++ standard.
