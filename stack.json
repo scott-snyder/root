@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "b25d0eb3950058aa032f67ce672005e7e1686ab9",
-  "head": "648e6113cd4928a02b58b1c84ea642efa1f0350f",
+  "prev": "abce199f922f178235dae1669dead010a2c1e952",
+  "head": "3566867e9a9363d2adc008880cc2d46f772c4130",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -11,11 +11,15 @@
     "cxxstd",
     "libname",
     "locallcg",
-    "cmake"
+    "cmake",
+    "clangfpe"
   ],
   "unapplied": [],
   "hidden": [],
   "patches": {
+    "clangfpe": {
+      "oid": "3566867e9a9363d2adc008880cc2d46f772c4130"
+    },
     "cmake": {
       "oid": "648e6113cd4928a02b58b1c84ea642efa1f0350f"
     },
