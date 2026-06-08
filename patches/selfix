@@ -1,0 +1,7 @@
+Bottom: 5d689afc5bed4562b7ce686beaa6fe9834b69406
+Top:    5ce7fb08a7f9d8017c8be8f1956fc8b88ca0bbee
+Author: scott snyder <sss@karma>
+Date:   2026-06-08 10:04:24 -0400
+
+Fix selection crash.
+
