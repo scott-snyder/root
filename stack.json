@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "d1311c82f4b088105861b5e564e99e49ae0a3e05",
-  "head": "cbe0235bc09d664412f08606f9dc46ea52aa78fd",
+  "prev": "91b8d75cbdff2e9681bc6867ae38968956ae05f6",
+  "head": "86be94827cfbfb2e3eed96ff5647578acbfebd5c",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -13,8 +13,7 @@
     "locallcg",
     "cmake",
     "clangfpe",
-    "warn",
-    "refresh-temp"
+    "warn"
   ],
   "unapplied": [],
   "hidden": [],
@@ -40,9 +39,6 @@
     "locallcg": {
       "oid": "ed7571de91fa1470ddb16a05485482e9e867ef94"
     },
-    "refresh-temp": {
-      "oid": "cbe0235bc09d664412f08606f9dc46ea52aa78fd"
-    },
     "selfix": {
       "oid": "731ea8a8b68b64597dc3161d887357f34b53d2e6"
     },
@@ -53,7 +49,7 @@
       "oid": "8790f3d3e29ba1aa4f765f1f25370824cff24621"
     },
     "warn": {
-      "oid": "d94b07136150917e4c8d9a7ef38fd457cfbd6247"
+      "oid": "86be94827cfbfb2e3eed96ff5647578acbfebd5c"
     }
   }
 }
