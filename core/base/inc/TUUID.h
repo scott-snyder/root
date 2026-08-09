@@ -69,6 +69,8 @@ protected:
 public:
    TUUID();
    TUUID(const char *uuid_str);
+   TUUID(const TUUID&) = default;
+   TUUID& operator=(const TUUID&) = default;
    virtual ~TUUID();
 
    static TUUID UUIDv4();
