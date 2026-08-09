@@ -26,7 +26,10 @@ class TClass;
 
 class TVirtualIsAProxy  {
 public:
-   virtual ~TVirtualIsAProxy() { }
+   TVirtualIsAProxy() = default;
+   TVirtualIsAProxy(const TVirtualIsAProxy&) = default;
+   TVirtualIsAProxy& operator=(const TVirtualIsAProxy&) = default;
+   virtual ~TVirtualIsAProxy() = default;
    virtual void SetClass(TClass *cl) = 0;
    virtual TClass* operator()(const void *obj) = 0;
 };
