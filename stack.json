@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "9f8850a754872a90de0f4eefbe06678a45b7893e",
-  "head": "77231f6309e680f52d060dee97d1947b3589f9a8",
+  "prev": "5c1e2ab3f7e2d40e0a40dc247d49d18cb3c3b68b",
+  "head": "150489de4b7015bde51c2337e51bd22a4bd11e9d",
   "applied": [
     "gitignore",
     "unused-warn",
@@ -12,7 +12,8 @@
     "libname",
     "locallcg",
     "cmake",
-    "clangfpe"
+    "clangfpe",
+    "warn"
   ],
   "unapplied": [],
   "hidden": [],
@@ -46,6 +47,9 @@
     },
     "unused-warn": {
       "oid": "cf787486c7ba7fb5a54f8aecc4a7df330f7aa903"
+    },
+    "warn": {
+      "oid": "150489de4b7015bde51c2337e51bd22a4bd11e9d"
     }
   }
 }
