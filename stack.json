@@ -1,14 +1,16 @@
 {
   "version": 5,
-  "prev": "d2f393466b8aca7c68ad1a6b9cd184a70a94dd19",
-  "head": "2cc222a47990f41eff3ff45c630dc1ec4e8ffd23",
+  "prev": "7fe275df3aa6411261fae1d286414049a616c8d8",
+  "head": "afa1061d2ef485603b77edf5810403cedaf56da4",
   "applied": [
     "gitignore",
     "unused-warn",
     "th2poly",
     "jitcrash",
     "selfix",
-    "cxxstd"
+    "cxxstd",
+    "libname",
+    "locallcg"
   ],
   "unapplied": [],
   "hidden": [],
@@ -21,6 +23,12 @@
     },
     "jitcrash": {
       "oid": "4f026714c03ae37a74ef471c03c42e379758ab8d"
+    },
+    "libname": {
+      "oid": "51c2953fb6246acbeac7e171d6957a32bde30cbb"
+    },
+    "locallcg": {
+      "oid": "afa1061d2ef485603b77edf5810403cedaf56da4"
     },
     "selfix": {
       "oid": "39149ed224c798bef8f113f453ac2ac8e474ab45"
