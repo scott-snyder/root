@@ -1,0 +1,8 @@
+Bottom: aceac94197290d319249d88cee0bef4adc674224
+Top:    e69ed33e760d056eb467c7d274cfd4610a9d5bf7
+Author: sss <sss@karma>
+Date:   2026-09-01 11:40:47 -0400
+
+In TAxis::FindBin, tell clang to optimize assuming FP operations may trap.
+
+Fixes some atlas test failures.
