@@ -1,0 +1,15 @@
+Bottom: 8a1aeea74e19145de16f95683bb31141fc1e5fc6
+Top:    1a914d4e5c1f342952800a592a5970413d7e0e03
+Author: scott snyder <sss@karma>
+Date:   2026-09-01 11:40:21 -0400
+
+Add TH2Poly::FindFixBin.
+
+For most TH* classes, FindFixBin acts as a const variant of FindBin.
+However, TH2Poly overrides FindBin with quite different semantics but
+does not also override FindFixBin.  Thus, calling TH2Poly::FindFixBin
+does something unexpected and quite likely wrong.
+
+Clean up by renaming TH2Poly::FindBin to TH2Poly::FindFixBin (since it doesn't
+actually do anything non-const) and add TH2Poly::FindBin forwarding to it.
+
